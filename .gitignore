@@ -1,0 +1,24 @@
+# Swift build artifacts
+.build/
+*.o
+*.d
+
+# CoreML models — Model/ covers runtime artifacts; mlmodelc is always derived
+Model/
+*.mlmodelc
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+scripts/.venv/
+
+# macOS
+.DS_Store
+
+# Xcode
+*.xcodeproj
+*.xcworkspace
+xcuserdata/

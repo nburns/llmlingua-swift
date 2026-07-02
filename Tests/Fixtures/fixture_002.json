@@ -1,0 +1,379 @@
+{
+  "input": [
+    "Machine learning is a subset of artificial intelligence that enables systems to learn and improve from experience without being explicitly programmed. It focuses on developing computer programs that can access data and use it to learn for themselves. The process begins with observations or data, such as examples, direct experience, or instruction, to look for patterns in data and make better decisions in the future."
+  ],
+  "rate": 0.6,
+  "python_version": "0.2.2",
+  "tiktoken_approximation": false,
+  "compressed": "Machine learning artificial intelligence enables systems to learn improve from experience without explicitly programmed. focuses on developing computer programs access data learn process begins with observations data examples direct experience instruction look for patterns data make better decisions future",
+  "compressed_list": [
+    "Machine learning artificial intelligence enables systems to learn improve from experience without explicitly programmed. focuses on developing computer programs access data learn process begins with observations data examples direct experience instruction look for patterns data make better decisions future"
+  ],
+  "origin_tokens": 72,
+  "compressed_tokens": 40,
+  "ratio": 1.8,
+  "word_probs": [
+    [
+      {
+        "word": "Machine",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "learning",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "is",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "a",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "subset",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "of",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "artificial",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "intelligence",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "that",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "enables",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "systems",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "to",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "learn",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "and",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "improve",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "from",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "experience",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "without",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "being",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "explicitly",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "programmed",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ".",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "It",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "focuses",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "on",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "developing",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "computer",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "programs",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "that",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "can",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "access",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "data",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "and",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "use",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "it",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "to",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "learn",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "for",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "themselves",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": ".",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "The",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "process",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "begins",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "with",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "observations",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "or",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "data",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ",",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "such",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "as",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "examples",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ",",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "direct",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "experience",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ",",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "or",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "instruction",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ",",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "to",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "look",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "for",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "patterns",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "in",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "data",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "and",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "make",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "better",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "decisions",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "in",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "the",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "future",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ".",
+        "prob": 0.0,
+        "kept": false
+      }
+    ]
+  ]
+}

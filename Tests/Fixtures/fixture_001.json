@@ -1,0 +1,394 @@
+{
+  "input": [
+    "The meeting was called to order at 9 AM. The agenda included a review of last quarter results, discussion of the upcoming product launch, and allocation of budget for the next fiscal year. The CEO presented the financial summary, highlighting a 12% increase in revenue compared to the same period last year. The CFO noted that operating costs had been reduced by 8% through efficiency initiatives."
+  ],
+  "rate": 0.5,
+  "python_version": "0.2.2",
+  "tiktoken_approximation": false,
+  "compressed": "meeting 9 AM agenda included review last quarter results upcoming product launch allocation budget next fiscal year. CEO presented financial summary 12 % increase revenue operating costs reduced 8 % efficiency initiatives",
+  "compressed_list": [
+    "meeting 9 AM agenda included review last quarter results upcoming product launch allocation budget next fiscal year. CEO presented financial summary 12 % increase revenue operating costs reduced 8 % efficiency initiatives"
+  ],
+  "origin_tokens": 78,
+  "compressed_tokens": 36,
+  "ratio": 2.2,
+  "word_probs": [
+    [
+      {
+        "word": "The",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "meeting",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "was",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "called",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "to",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "order",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "at",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "9",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "AM",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ".",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "The",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "agenda",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "included",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "a",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "review",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "of",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "last",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "quarter",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "results",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ",",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "discussion",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "of",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "the",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "upcoming",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "product",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "launch",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ",",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "and",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "allocation",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "of",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "budget",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "for",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "the",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "next",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "fiscal",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "year",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ".",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "The",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "CEO",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "presented",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "the",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "financial",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "summary",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ",",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "highlighting",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "a",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "12",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "%",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "increase",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "in",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "revenue",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "compared",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "to",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "the",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "same",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "period",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "last",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "year",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": ".",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "The",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "CFO",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "noted",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "that",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "operating",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "costs",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "had",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "been",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "reduced",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "by",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "8",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "%",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "through",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "efficiency",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "initiatives",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ".",
+        "prob": 0.0,
+        "kept": false
+      }
+    ]
+  ]
+}

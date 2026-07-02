@@ -1,0 +1,379 @@
+{
+  "input": [
+    "The stock market experienced significant volatility today as investors reacted to the latest inflation data. The S&P 500 fell 2.3% while the Nasdaq dropped 3.1%. Technology stocks led the decline with several major companies losing more than 5% of their value. Analysts expect continued uncertainty in the coming weeks as the Federal Reserve meets to discuss interest rate policy."
+  ],
+  "rate": 0.7,
+  "python_version": "0.2.2",
+  "tiktoken_approximation": false,
+  "compressed": "stock market experienced volatility today investors reacted to inflation data S & P 500 fell 2. 3 % Nasdaq dropped 3. 1 % Technology stocks led decline major companies losing 5 % value. Analysts expect uncertainty Federal Reserve meets discuss interest rate policy",
+  "compressed_list": [
+    "stock market experienced volatility today investors reacted to inflation data S & P 500 fell 2. 3 % Nasdaq dropped 3. 1 % Technology stocks led decline major companies losing 5 % value. Analysts expect uncertainty Federal Reserve meets discuss interest rate policy"
+  ],
+  "origin_tokens": 76,
+  "compressed_tokens": 54,
+  "ratio": 1.4,
+  "word_probs": [
+    [
+      {
+        "word": "The",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "stock",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "market",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "experienced",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "significant",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "volatility",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "today",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "as",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "investors",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "reacted",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "to",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "the",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "latest",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "inflation",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "data",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ".",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "The",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "S",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "&",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "P",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "500",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "fell",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "2",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ".",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "3",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "%",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "while",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "the",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "Nasdaq",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "dropped",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "3",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ".",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "1",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "%",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ".",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "Technology",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "stocks",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "led",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "the",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "decline",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "with",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "several",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "major",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "companies",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "losing",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "more",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "than",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "5",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "%",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "of",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "their",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "value",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ".",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "Analysts",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "expect",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "continued",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "uncertainty",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "in",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "the",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "coming",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "weeks",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "as",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "the",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "Federal",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "Reserve",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "meets",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "to",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "discuss",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "interest",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "rate",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "policy",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ".",
+        "prob": 0.0,
+        "kept": false
+      }
+    ]
+  ]
+}

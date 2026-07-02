@@ -1,0 +1,379 @@
+{
+  "input": [
+    "Software engineers design, develop, and maintain software systems. They work across many domains including web development, mobile applications, embedded systems, and artificial intelligence. A typical day might involve writing code, reviewing pull requests, debugging issues, attending planning meetings, and collaborating with product managers and designers. Strong problem-solving skills and knowledge of data structures and algorithms are essential."
+  ],
+  "rate": 0.5,
+  "python_version": "0.2.2",
+  "tiktoken_approximation": false,
+  "compressed": "Software engineers design systems work domains web development mobile applications embedded systems artificial intelligence day writing code requests debugging planning meetings collaborating product managers designers problem - solving skills data structures algorithms essential",
+  "compressed_list": [
+    "Software engineers design systems work domains web development mobile applications embedded systems artificial intelligence day writing code requests debugging planning meetings collaborating product managers designers problem - solving skills data structures algorithms essential"
+  ],
+  "origin_tokens": 71,
+  "compressed_tokens": 33,
+  "ratio": 2.2,
+  "word_probs": [
+    [
+      {
+        "word": "Software",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "engineers",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "design",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ",",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "develop",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": ",",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "and",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "maintain",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "software",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "systems",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ".",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "They",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "work",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "across",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "many",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "domains",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "including",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "web",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "development",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ",",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "mobile",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "applications",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ",",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "embedded",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "systems",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ",",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "and",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "artificial",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "intelligence",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ".",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "A",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "typical",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "day",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "might",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "involve",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "writing",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "code",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ",",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "reviewing",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "pull",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "requests",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ",",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "debugging",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "issues",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": ",",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "attending",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "planning",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "meetings",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ",",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "and",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "collaborating",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "with",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "product",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "managers",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "and",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "designers",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ".",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "Strong",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "problem",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "-",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "solving",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "skills",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "and",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "knowledge",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "of",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "data",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "structures",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "and",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "algorithms",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "are",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "essential",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ".",
+        "prob": 0.0,
+        "kept": false
+      }
+    ]
+  ]
+}

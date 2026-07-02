@@ -1,0 +1,339 @@
+{
+  "input": [
+    "The patient presented with fever, cough, and shortness of breath for three days. Temperature was 38.9 degrees Celsius. Oxygen saturation was 94% on room air. Chest X-ray showed bilateral infiltrates consistent with pneumonia. Blood cultures were drawn and empiric antibiotics were started. The patient was admitted for further monitoring and treatment."
+  ],
+  "rate": 0.4,
+  "python_version": "0.2.2",
+  "tiktoken_approximation": false,
+  "compressed": "fever cough three days 38. 9 degrees Celsius Oxygen saturation 94 % infiltrates pneumonia Blood cultures antibiotics admitted monitoring",
+  "compressed_list": [
+    "fever cough three days 38. 9 degrees Celsius Oxygen saturation 94 % infiltrates pneumonia Blood cultures antibiotics admitted monitoring"
+  ],
+  "origin_tokens": 68,
+  "compressed_tokens": 25,
+  "ratio": 2.7,
+  "word_probs": [
+    [
+      {
+        "word": "The",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "patient",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "presented",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "with",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "fever",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ",",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "cough",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ",",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "and",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "shortness",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "of",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "breath",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "for",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "three",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "days",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ".",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "Temperature",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "was",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "38",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ".",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "9",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "degrees",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "Celsius",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ".",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "Oxygen",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "saturation",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "was",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "94",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "%",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "on",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "room",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "air",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": ".",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "Chest",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "X",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "-",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "ray",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "showed",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "bilateral",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "infiltrates",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "consistent",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "with",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "pneumonia",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": ".",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "Blood",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "cultures",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "were",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "drawn",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "and",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "empiric",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "antibiotics",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "were",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "started",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": ".",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "The",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "patient",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "was",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "admitted",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "for",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "further",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "monitoring",
+        "prob": 1.0,
+        "kept": true
+      },
+      {
+        "word": "and",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": "treatment",
+        "prob": 0.0,
+        "kept": false
+      },
+      {
+        "word": ".",
+        "prob": 0.0,
+        "kept": false
+      }
+    ]
+  ]
+}
